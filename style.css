@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  color: #fff;
+  background: #000;
+  scroll-behavior: smooth;
+}
+
+.block {
+  min-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 45px 15px;
+  text-align: center;
+  transition: background 1s ease;
+}
+
+.light {
+  background: linear-gradient(to bottom, #ffe6cc, #ffcc99);
+  color: #222;
+}
+
+.dark {
+  background: linear-gradient(to bottom, #4b2e05, #2b1a02);
+}
+
+.calm {
+  background: linear-gradient(to bottom, #133b27, #1e5631);
+}
+
+.warm {
+  background: linear-gradient(to bottom, #e0a96d, #d68a59);
+}
+
+.neutral {
+  background: linear-gradient(to bottom, #444, #111);
+}
+
+.end {
+  background: linear-gradient(to bottom, #1b1b1b, #000);
+}
+
+h1, h2 {
+  margin-bottom: 20px;
+}
+
+p {
+  max-width: 800px;
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+/* --- Монетка --- */
+.coin {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: gold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  perspective: 1000px;
+  position: relative;
+  margin: 30px 0;
+  transition: transform 0.6s ease;
+}
+
+.side {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  backface-visibility: hidden;
+}
+
+.back {
+  transform: rotateY(180deg);
+}
+
+#result {
+  font-size: 22px;
+  margin-top: 20px;
+  color: #f5c542;
+}
